@@ -1,0 +1,4 @@
+[wokwi]
+version = 1
+firmware = "button_led.hex"
+elf = "button_led.elf"
