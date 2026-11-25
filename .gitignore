@@ -1,0 +1,6 @@
+# Local editor configuration (includes machine-specific compiler paths)
+.vscode/
+
+# Generated AVR build outputs
+*.elf
+*.hex
