@@ -1,0 +1,4 @@
+[wokwi]
+version = 1
+firmware = "timer_button_led.hex"
+elf = "timer_button_led.elf"
